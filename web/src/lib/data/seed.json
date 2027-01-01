@@ -20,7 +20,7 @@
       "status": "held",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "sort_order": 2,
-      "summary": "議案等20件を収録。一般質問は9名です。"
+      "summary": "議案等22件を収録。一般質問は9名です。"
     },
     {
       "id": "r8-september",
@@ -31,7 +31,7 @@
       "status": "held",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "sort_order": 3,
-      "summary": "議案等24件を収録。一般質問は10名です。"
+      "summary": "議案等26件を収録。一般質問は10名です。"
     },
     {
       "id": "r8-october-extra",
@@ -121,7 +121,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 1
+      "sort_order": 3
     },
     {
       "id": "heguri-r8-june-02",
@@ -132,7 +132,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 2
+      "sort_order": 4
     },
     {
       "id": "heguri-r8-june-03",
@@ -143,7 +143,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 3
+      "sort_order": 5
     },
     {
       "id": "heguri-r8-june-04",
@@ -154,7 +154,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 4
+      "sort_order": 6
     },
     {
       "id": "heguri-r8-june-05",
@@ -165,7 +165,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 5
+      "sort_order": 7
     },
     {
       "id": "heguri-r8-june-06",
@@ -176,7 +176,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 6
+      "sort_order": 8
     },
     {
       "id": "heguri-r8-june-07",
@@ -187,7 +187,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 7
+      "sort_order": 9
     },
     {
       "id": "heguri-r8-june-08",
@@ -198,7 +198,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 8
+      "sort_order": 10
     },
     {
       "id": "heguri-r8-june-09",
@@ -209,7 +209,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 9
+      "sort_order": 11
     },
     {
       "id": "heguri-r8-june-10",
@@ -220,7 +220,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 10
+      "sort_order": 12
     },
     {
       "id": "heguri-r8-june-11",
@@ -231,7 +231,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 11
+      "sort_order": 13
     },
     {
       "id": "heguri-r8-june-12",
@@ -242,7 +242,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 12
+      "sort_order": 14
     },
     {
       "id": "heguri-r8-june-13",
@@ -253,7 +253,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 13
+      "sort_order": 15
     },
     {
       "id": "heguri-r8-june-14",
@@ -264,7 +264,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 14
+      "sort_order": 16
     },
     {
       "id": "heguri-r8-june-15",
@@ -275,7 +275,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 15
+      "sort_order": 17
     },
     {
       "id": "heguri-r8-june-16",
@@ -286,7 +286,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 16
+      "sort_order": 18
     },
     {
       "id": "heguri-r8-june-17",
@@ -297,7 +297,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 17
+      "sort_order": 19
     },
     {
       "id": "heguri-r8-june-18",
@@ -308,7 +308,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 18
+      "sort_order": 20
     },
     {
       "id": "heguri-r8-june-19",
@@ -319,7 +319,7 @@
       "result": "不採択",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 19
+      "sort_order": 21
     },
     {
       "id": "heguri-r8-june-20",
@@ -330,7 +330,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
-      "sort_order": 20
+      "sort_order": 22
     },
     {
       "id": "heguri-r8-september-01",
@@ -341,7 +341,7 @@
       "result": "原案承認",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 1
+      "sort_order": 3
     },
     {
       "id": "heguri-r8-september-02",
@@ -352,7 +352,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 2
+      "sort_order": 4
     },
     {
       "id": "heguri-r8-september-03",
@@ -363,7 +363,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 3
+      "sort_order": 5
     },
     {
       "id": "heguri-r8-september-04",
@@ -374,7 +374,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 4
+      "sort_order": 6
     },
     {
       "id": "heguri-r8-september-05",
@@ -385,7 +385,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 5
+      "sort_order": 7
     },
     {
       "id": "heguri-r8-september-06",
@@ -396,7 +396,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 6
+      "sort_order": 8
     },
     {
       "id": "heguri-r8-september-07",
@@ -407,7 +407,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 7
+      "sort_order": 9
     },
     {
       "id": "heguri-r8-september-08",
@@ -418,7 +418,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 8
+      "sort_order": 10
     },
     {
       "id": "heguri-r8-september-09",
@@ -429,7 +429,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 9
+      "sort_order": 11
     },
     {
       "id": "heguri-r8-september-10",
@@ -440,7 +440,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 10
+      "sort_order": 12
     },
     {
       "id": "heguri-r8-september-11",
@@ -451,7 +451,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 11
+      "sort_order": 13
     },
     {
       "id": "heguri-r8-september-12",
@@ -462,7 +462,7 @@
       "result": "原案同意",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 12
+      "sort_order": 14
     },
     {
       "id": "heguri-r8-september-13",
@@ -473,7 +473,7 @@
       "result": "原案承認",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 13
+      "sort_order": 15
     },
     {
       "id": "heguri-r8-september-14",
@@ -484,7 +484,7 @@
       "result": "原案認定",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 14
+      "sort_order": 16
     },
     {
       "id": "heguri-r8-september-15",
@@ -495,7 +495,7 @@
       "result": "原案認定",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 15
+      "sort_order": 17
     },
     {
       "id": "heguri-r8-september-16",
@@ -506,7 +506,7 @@
       "result": "原案認定",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 16
+      "sort_order": 18
     },
     {
       "id": "heguri-r8-september-17",
@@ -517,7 +517,7 @@
       "result": "原案認定",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 17
+      "sort_order": 19
     },
     {
       "id": "heguri-r8-september-18",
@@ -528,7 +528,7 @@
       "result": "原案認定",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 18
+      "sort_order": 20
     },
     {
       "id": "heguri-r8-september-19",
@@ -539,7 +539,7 @@
       "result": "原案認定",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 19
+      "sort_order": 21
     },
     {
       "id": "heguri-r8-september-20",
@@ -550,7 +550,7 @@
       "result": "原案認定",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 20
+      "sort_order": 22
     },
     {
       "id": "heguri-r8-september-21",
@@ -561,7 +561,7 @@
       "result": "原案認定",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 21
+      "sort_order": 23
     },
     {
       "id": "heguri-r8-september-22",
@@ -572,7 +572,7 @@
       "result": "原案認定",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 22
+      "sort_order": 24
     },
     {
       "id": "heguri-r8-september-23",
@@ -583,7 +583,7 @@
       "result": "原案認定",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 23
+      "sort_order": 25
     },
     {
       "id": "heguri-r8-september-24",
@@ -594,7 +594,7 @@
       "result": "原案可決",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
-      "sort_order": 24
+      "sort_order": 26
     },
     {
       "id": "heguri-r8-october-extra-01",
@@ -903,6 +903,50 @@
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 27
+    },
+    {
+      "id": "heguri-r8-june-report-01",
+      "session_id": "r8-june",
+      "number_label": "報告第1号",
+      "kind": "報告",
+      "title": "議会の委任による専決処分の報告について（和解及び損害賠償の額の決定について）",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13523.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "heguri-r8-june-report-02",
+      "session_id": "r8-june",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "議会の委任による専決処分の報告について（奈良簡易裁判所への調停申立て等について）",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13523.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "heguri-r8-september-report-03",
+      "session_id": "r8-september",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "議会の委任による専決処分の報告について（和解及び損害賠償の額の決定について）",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13892.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "heguri-r8-september-report-04",
+      "session_id": "r8-september",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "放棄した債権の報告について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13892.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
     }
   ],
   "bill_contents": [
@@ -1437,6 +1481,174 @@
       "summary": "「奈良県広域水道企業団議会議員の選挙」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に選挙として掲載されています。結果は「指名推薦」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
       "body": "「奈良県広域水道企業団議会議員の選挙」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に選挙として掲載されています。結果は「指名推薦」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
       "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-report-01",
+      "level": "normal",
+      "summary": "令和8年3月13日、平群南小学校職員駐車場で草刈り作業中の飛び石により駐車中の自動車の窓ガラスが破損した件について、損害賠償額22万2,002円で和解した専決処分（専決日5月11日）の報告です。議決は行われていません。",
+      "body": "令和8年3月13日、平群南小学校職員駐車場で草刈り作業中の飛び石により駐車中の自動車の窓ガラスが破損した件について、損害賠償額22万2,002円で和解した専決処分（専決日5月11日）の報告です。議決は行われていません。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13523.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-report-02",
+      "level": "normal",
+      "summary": "町営下垣内住宅22号を無断で取り壊して建物を新築し長期間土地を占有し続けている件について、相続人に対し物件の収去と土地の明渡しを求め奈良簡易裁判所へ調停を申し立てる専決処分（専決日5月15日）の報告です。代理人弁護士を選任し、調停で解決しなければ建物収去・用地明渡し請求訴訟の提起や控訴・上告も行う方針が示されました。議決は行われていません。",
+      "body": "町営下垣内住宅22号を無断で取り壊して建物を新築し長期間土地を占有し続けている件について、相続人に対し物件の収去と土地の明渡しを求め奈良簡易裁判所へ調停を申し立てる専決処分（専決日5月15日）の報告です。代理人弁護士を選任し、調停で解決しなければ建物収去・用地明渡し請求訴訟の提起や控訴・上告も行う方針が示されました。議決は行われていません。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13523.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-september-report-03",
+      "level": "normal",
+      "summary": "令和8年6月26日の大雨で町道四辻路線のアスファルトがはがれて生じた段差により走行中の自動車の車底部が破損した件について、損害賠償額1万5,604円（過失割合50％）で和解した専決処分（専決日7月30日）の報告です。議決は行われていません。",
+      "body": "令和8年6月26日の大雨で町道四辻路線のアスファルトがはがれて生じた段差により走行中の自動車の車底部が破損した件について、損害賠償額1万5,604円（過失割合50％）で和解した専決処分（専決日7月30日）の報告です。議決は行われていません。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13892.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-september-report-04",
+      "level": "normal",
+      "summary": "平群町債権管理条例に基づく債権放棄の報告です。住宅新築資金等貸付金について、債務者・債務引受人・連帯保証人がいずれも亡くなり相続人が不存在のため、1人分107件（107か月分）195万9,410円を放棄しました。議員懇談会で104件と報告していた点は107件が正しいと訂正されました。議決は行われていません。",
+      "body": "平群町債権管理条例に基づく債権放棄の報告です。住宅新築資金等貸付金について、債務者・債務引受人・連帯保証人がいずれも亡くなり相続人が不存在のため、1人分107件（107か月分）195万9,410円を放棄しました。議員懇談会で104件と報告していた点は107件が正しいと訂正されました。議決は行われていません。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13892.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-may-extra-01",
+      "level": "detailed",
+      "summary": "5月臨時会で原案承認。軽自動車税環境性能割の廃止による減収と住宅ローン控除の扱いが質疑の中心でした。",
+      "body": "令和8年5月8日の第3回臨時会で審議され、討論なし・異議なしで原案承認されました。山口昌亮議員が、軽自動車税環境性能割がなくなることによる税収への影響を質問し、町は令和7年度分約320万5,000円の減収が見込まれる一方、令和8年度減収分は地方特例交付金で補填され、軽自動車税減収補填特例交付金300万円を予算計上していると答弁しました。住宅ローン控除の期間延長については施行日（令和9年1月1日）が未到来のため、改めて議案として上程する予定と説明されました。固定資産税の「わがまち特例」は国の参酌基準と同等の割合で設定しており、軽減の実例はないことも確認されました。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13474.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-may-extra-02",
+      "level": "detailed",
+      "summary": "5月臨時会で原案承認。清掃センター合併浄化槽設置が1年間未着工だった理由を町が謝罪しました。",
+      "body": "令和8年5月8日の第3回臨時会で審議され、討論なし・異議なしで原案承認されました。山口昌亮議員が年度内に執行できなかった理由と令和7年度決算見込みを質問しました。町は、清掃センターの合併浄化槽設置について、施行期間の見誤り、他の懸案事項を優先して後回しにしたこと、執行管理の不足を理由に挙げて謝罪し、繰越しとなったと説明しました。令和7年度一般会計の実質収支は2億円弱に近い決算になる見込みで、財政危機改善計画の見通しに近い数値になると答弁しました。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13474.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-may-extra-03",
+      "level": "detailed",
+      "summary": "5月臨時会で原案可決。国民健康保険税の軽減対象世帯の拡大数が示され、減免世帯の多さが指摘されました。",
+      "body": "令和8年5月8日の第3回臨時会で審議され、討論なし・異議なしで原案可決されました。植田いずみ議員の質問に対し、町は軽減判定基準の拡大により、5割軽減（医療・支援金分）が298世帯から306世帯へ、2割軽減（医療・支援金分）が330世帯から337世帯へ増えるなど、対象世帯・被保険者数の変化を示しました。山口昌亮議員は、国保加入世帯の3分の2近くが減免措置を受ける所得状況であることを指摘し、県全体の状況調査と県への問題提起を求めました。町は県下の状況を確認したうえで県にも確認すると答弁しました。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13474.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-may-extra-04",
+      "level": "detailed",
+      "summary": "5月臨時会で原案同意。山本隆史議員が監査委員に選任されました。",
+      "body": "令和8年5月8日の第3回臨時会で、議長・副議長の改選に続いて追加日程として審議されました。議会選出の監査委員について山本隆史議員を選任するもので、本人は自己の一身上に関する事項のため退席し、質疑・討論なし、異議なしで原案どおり選任同意されました。山本議員は令和7年度の監査経験を生かして令和8年度も職務を全うしたいと挨拶しました。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13474.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-report-01",
+      "level": "detailed",
+      "summary": "6月定例会初日に報告された専決処分の報告です（議決なし）。",
+      "body": "令和8年3月13日、平群南小学校職員駐車場で草刈り作業中の飛び石により駐車中の自動車の窓ガラスが破損した件について、損害賠償額22万2,002円で和解した専決処分（専決日5月11日）の報告です。議決は行われていません。6月9日の本会議初日に報告されました。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13523.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-report-02",
+      "level": "detailed",
+      "summary": "6月定例会初日に報告された専決処分の報告です（議決なし）。",
+      "body": "町営下垣内住宅22号を無断で取り壊して建物を新築し長期間土地を占有し続けている件について、相続人に対し物件の収去と土地の明渡しを求め奈良簡易裁判所へ調停を申し立てる専決処分（専決日5月15日）の報告です。代理人弁護士を選任し、調停で解決しなければ建物収去・用地明渡し請求訴訟の提起や控訴・上告も行う方針が示されました。議決は行われていません。6月9日の本会議初日に報告されました。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13523.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-01",
+      "level": "detailed",
+      "summary": "6月定例会で原案可決。消防団員等公務災害補償の基準を定める政令改正に伴う条例改正です。",
+      "body": "令和8年6月11日の本会議で審議され、質疑・討論なし、異議なしで原案可決されました。非常勤消防団員等の公務災害補償の基準を定める政令の一部改正に伴い、補償基準額等を改正するものです。議会だより第307号（2026年8月1日発行）の議決結果賛否一覧では、出席議員全員が賛成しています。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-02",
+      "level": "detailed",
+      "summary": "6月定例会で原案可決。介護保険制度改正に伴うシステム改修等を含む一般会計補正予算です。",
+      "body": "令和8年6月11日の本会議で審議され、討論なし・異議なしで原案可決されました。植田いずみ議員が制度改正の内容を質問し、町は、介護保険施設の食費の基準費用額が1日当たり1,445円から1,545円へ100円引き上げられ、低所得者の一部区分の負担限度額も30円から60円へ引き上げられる改正が令和8年8月から施行されると説明しました。補足給付のない利用者は年換算3万6,500円、第3段階1は1万950円、第3段階2は食費・居住費合わせて年換算5万8,400円の負担増になることも示されました。利用者への周知は負担限度額認定証の更新時に別添で同封し、町ホームページでも行うと答弁しました。第10期介護保険料については、基金が約1億円程度のため引き下げへの活用は難しく、保険料が上がる認識であることも示されました。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-03",
+      "level": "detailed",
+      "summary": "6月定例会で原案可決。介護保険の補足給付変更に伴う町の負担増は約26万5,000円と示されました。",
+      "body": "令和8年6月11日の本会議で審議され、討論なし・異議なしで原案可決されました。植田いずみ議員が補足給付変更による町の負担への影響を質問し、町は段階ごとの影響額を示しました。第1段階5名・第2段階37名は自己負担据置きで基準費用額引き上げ分が補足給付となり、第3段階1（22名）は差額70円、第3段階2（75名）は40円が補足給付となります。町の負担割合12.5％で合計約26万5,000円の負担増になる見込みと答弁しました。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-04",
+      "level": "detailed",
+      "summary": "6月定例会で原案同意。片井輝夫氏が公平委員会委員に再任されました。",
+      "body": "令和8年6月11日の本会議で審議され、質疑・討論なし、異議なしで原案同意されました。公平委員会委員の片井輝夫氏が令和8年7月23日に任期満了を迎えるため引き続き選任するもので、町長は、片井氏が令和2年12月から公平委員として活動しており、経験を生かして引き続き活躍いただきたいと説明しました。議会だより第307号の賛否一覧でも全員賛成です。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-05",
+      "level": "detailed",
+      "summary": "6月定例会で原案同意。寺脇功氏が農業委員会委員に新任されました。",
+      "body": "令和8年6月11日の本会議で、同意第4号から同意第17号までの農業委員会委員任命14件が一括議題となり、質疑なしで1件ごとに討論・採決が行われ、同意第4号は異議なしで原案同意されました。任命されるのは寺脇功氏（新任、団体等からの推薦）です。農業委員会は農地の売買・賃貸借の許可や農地転用案件への意見具申などを担う行政委員会で、現委員の任期満了（令和8年7月19日）に伴い、定数14名に対して公募・推薦により新任8名・再任6名の14名が選出されました。議会だより第307号の賛否一覧でも全員賛成です。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-06",
+      "level": "detailed",
+      "summary": "6月定例会で原案同意。北川雅史氏が農業委員会委員に再任されました。",
+      "body": "令和8年6月11日の本会議で、同意第4号から同意第17号までの農業委員会委員任命14件が一括議題となり、質疑なしで1件ごとに討論・採決が行われ、同意第5号は異議なしで原案同意されました。任命されるのは北川雅史氏（再任、団体等からの推薦）です。農業委員会は農地の売買・賃貸借の許可や農地転用案件への意見具申などを担う行政委員会で、現委員の任期満了（令和8年7月19日）に伴い、定数14名に対して公募・推薦により新任8名・再任6名の14名が選出されました。議会だより第307号の賛否一覧でも全員賛成です。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-07",
+      "level": "detailed",
+      "summary": "6月定例会で原案同意。小谷容久氏が農業委員会委員に再任されました。",
+      "body": "令和8年6月11日の本会議で、同意第4号から同意第17号までの農業委員会委員任命14件が一括議題となり、質疑なしで1件ごとに討論・採決が行われ、同意第6号は異議なしで原案同意されました。任命されるのは小谷容久氏（再任、団体等からの推薦）です。農業委員会は農地の売買・賃貸借の許可や農地転用案件への意見具申などを担う行政委員会で、現委員の任期満了（令和8年7月19日）に伴い、定数14名に対して公募・推薦により新任8名・再任6名の14名が選出されました。議会だより第307号の賛否一覧でも全員賛成です。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-08",
+      "level": "detailed",
+      "summary": "6月定例会で原案同意。乾勝光氏が農業委員会委員に新任されました。",
+      "body": "令和8年6月11日の本会議で、同意第4号から同意第17号までの農業委員会委員任命14件が一括議題となり、質疑なしで1件ごとに討論・採決が行われ、同意第7号は異議なしで原案同意されました。任命されるのは乾勝光氏（新任、団体等からの推薦）です。農業委員会は農地の売買・賃貸借の許可や農地転用案件への意見具申などを担う行政委員会で、現委員の任期満了（令和8年7月19日）に伴い、定数14名に対して公募・推薦により新任8名・再任6名の14名が選出されました。議会だより第307号の賛否一覧でも全員賛成です。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-09",
+      "level": "detailed",
+      "summary": "6月定例会で原案同意。大西久史氏が農業委員会委員に新任されました。",
+      "body": "令和8年6月11日の本会議で、同意第4号から同意第17号までの農業委員会委員任命14件が一括議題となり、質疑なしで1件ごとに討論・採決が行われ、同意第8号は異議なしで原案同意されました。任命されるのは大西久史氏（新任、団体等からの推薦）です。農業委員会は農地の売買・賃貸借の許可や農地転用案件への意見具申などを担う行政委員会で、現委員の任期満了（令和8年7月19日）に伴い、定数14名に対して公募・推薦により新任8名・再任6名の14名が選出されました。議会だより第307号の賛否一覧でも全員賛成です。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-10",
+      "level": "detailed",
+      "summary": "6月定例会で原案同意。東伸幸氏が農業委員会委員に新任されました。",
+      "body": "令和8年6月11日の本会議で、同意第4号から同意第17号までの農業委員会委員任命14件が一括議題となり、質疑なしで1件ごとに討論・採決が行われ、同意第9号は異議なしで原案同意されました。任命されるのは東伸幸氏（新任、団体等からの推薦）です。農業委員会は農地の売買・賃貸借の許可や農地転用案件への意見具申などを担う行政委員会で、現委員の任期満了（令和8年7月19日）に伴い、定数14名に対して公募・推薦により新任8名・再任6名の14名が選出されました。議会だより第307号の賛否一覧でも全員賛成です。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-11",
+      "level": "detailed",
+      "summary": "6月定例会で原案同意。谷川裕章氏が農業委員会委員に新任されました。",
+      "body": "令和8年6月11日の本会議で、同意第4号から同意第17号までの農業委員会委員任命14件が一括議題となり、質疑なしで1件ごとに討論・採決が行われ、同意第10号は異議なしで原案同意されました。任命されるのは谷川裕章氏（新任、団体等からの推薦）です。農業委員会は農地の売買・賃貸借の許可や農地転用案件への意見具申などを担う行政委員会で、現委員の任期満了（令和8年7月19日）に伴い、定数14名に対して公募・推薦により新任8名・再任6名の14名が選出されました。議会だより第307号の賛否一覧でも全員賛成です。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-12",
+      "level": "detailed",
+      "summary": "6月定例会で原案同意。米田幸弘氏が農業委員会委員に再任されました。",
+      "body": "令和8年6月11日の本会議で、同意第4号から同意第17号までの農業委員会委員任命14件が一括議題となり、質疑なしで1件ごとに討論・採決が行われ、同意第11号は異議なしで原案同意されました。任命されるのは米田幸弘氏（再任、団体等からの推薦）です。農業委員会は農地の売買・賃貸借の許可や農地転用案件への意見具申などを担う行政委員会で、現委員の任期満了（令和8年7月19日）に伴い、定数14名に対して公募・推薦により新任8名・再任6名の14名が選出されました。議会だより第307号の賛否一覧でも全員賛成です。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-13",
+      "level": "detailed",
+      "summary": "6月定例会で原案同意。中筋里美氏が農業委員会委員に新任されました。",
+      "body": "令和8年6月11日の本会議で、同意第4号から同意第17号までの農業委員会委員任命14件が一括議題となり、質疑なしで1件ごとに討論・採決が行われ、同意第12号は異議なしで原案同意されました。任命されるのは中筋里美氏（新任、団体等からの推薦）です。農業委員会は農地の売買・賃貸借の許可や農地転用案件への意見具申などを担う行政委員会で、現委員の任期満了（令和8年7月19日）に伴い、定数14名に対して公募・推薦により新任8名・再任6名の14名が選出されました。議会だより第307号の賛否一覧でも全員賛成です。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
+    },
+    {
+      "bill_id": "heguri-r8-june-14",
+      "level": "detailed",
+      "summary": "6月定例会で原案同意。増田洋之氏が農業委員会委員に新任されました。",
+      "body": "令和8年6月11日の本会議で、同意第4号から同意第17号までの農業委員会委員任命14件が一括議題となり、質疑なしで1件ごとに討論・採決が行われ、同意第13号は異議なしで原案同意されました。任命されるのは増田洋之氏（新任、団体等からの推薦）です。農業委員会は農地の売買・賃貸借の許可や農地転用案件への意見具申などを担う行政委員会で、現委員の任期満了（令和8年7月19日）に伴い、定数14名に対して公募・推薦により新任8名・再任6名の14名が選出されました。議会だより第307号の賛否一覧でも全員賛成です。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13524.pdf"
     }
   ],
   "general_questions": [
